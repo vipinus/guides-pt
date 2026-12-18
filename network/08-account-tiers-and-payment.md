@@ -89,11 +89,10 @@ Na China continental, depois que você clica em "Confirmar pagamento", a página
 - Os créditos também renovam por mês (contado como 30 dias) ou por ano (contado como 365 dias), mas créditos não têm desconto.
 - Para quem serve: quem usa só uns dez dias por mês ou precisa só de alguns dias antes de voltar à China. Se você usa todo dia, a assinatura mensal compensa mais; no plano Básico, se você usa mais de 14 dias por mês, vale assinar por mês.
 
-## Teste grátis, bônus por convite e meses inclusos com o roteador
+## Teste grátis e bônus por convite
 
 - Teste: depois de se cadastrar, peça na página inicial, sem cartão de crédito; um código de teste chega no seu e-mail e você digita os 6 dígitos para ativar; uma vez por conta, 30 minutos, e o teste não inclui roteador.
 - Convite: depois que um amigo se cadastra pelo seu link de indicação e faz o primeiro pagamento, você e o amigo ganham 15 créditos cada, direto no saldo de créditos, igual em qualquer plano e sem limite de pessoas. O plano Básico usa 1 crédito por dia, então 15 créditos dão cerca de 15 dias e podem ser usados para renovar por dia.
-- O serviço incluído na compra do roteador (modelos com 2 anos) é convertido na proporção inversa do preço, então o valor é o mesmo em qualquer plano: Básico 2 anos, Padrão 12 meses, Pro 6 meses, Elite 3 meses, Empresa 1 mês; o Supremo não tem meses inclusos.
 
 ## Depois do vencimento
 
