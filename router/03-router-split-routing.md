@@ -43,7 +43,7 @@ O sentido de acessar a China a partir do exterior não mudou.
 
 ## Roteador vinculado à conta
 
-A maioria dos serviços vincula o roteador à conta (pelo endereço MAC). Nós vinculamos de 1 a 6 roteadores por conta, conforme o plano; com o limite atingido, para trocar de roteador você desvincula um primeiro. Assim, a conta continua só sua.
+A maioria dos serviços vincula o roteador à conta (pelo endereço MAC). Nós vinculamos de 1 a 4 roteadores por conta, conforme o plano; com o limite atingido, para trocar de roteador você desvincula um primeiro. Assim, a conta continua só sua.
 
 ---
-Organizado pela equipe [LeoTun](https://www.leotun.com/pt?utm_source=github&utm_content=router-03) · Dúvidas? Veja a [página de contato](https://www.leotun.com/pt/contact?utm_source=github&utm_content=router-03) (grupos, e-mail e suporte estão todos lá) · Cadastre-se e ganhe 30 minutos de teste grátis; convide um amigo que pague e cada um ganha 15 créditos (cerca de 15 dias do plano Básico), oferta permanente
+Organizado pela equipe [LeoTun](https://www.leotun.com/pt?utm_source=github&utm_content=router-03) · Dúvidas? Veja a [página de contato](https://www.leotun.com/pt/contact?utm_source=github&utm_content=router-03) (grupos, e-mail e suporte estão todos lá) · Cadastre-se e ganhe 30 minutos de teste grátis; convide um amigo que pague e cada um ganha 15 créditos (cerca de 15 dias do plano Individual), oferta permanente
