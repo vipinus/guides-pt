@@ -9,7 +9,7 @@ Este guia é para quem já tem um roteador de um modelo da lista de compatíveis
 ## Antes de começar
 
 - **Confira se o seu modelo é compatível.** Entre na conta, abra a seção **Roteador** e procure o seu modelo pela marca. A revisão de hardware depois do nome do modelo (v1, v2 etc.) também precisa bater.
-- **Sua conta precisa estar ativa.** Os seis planos pagos podem usar roteador (o teste grátis não).
+- **Sua conta precisa estar ativa.** Os quatro planos pagos podem usar roteador (o teste grátis não).
 - **Tenha um cabo de rede à mão.** A porta WAN do roteador vai no seu modem ou no roteador principal. Durante a instalação, é melhor ligar também o computador ao roteador por cabo; é mais estável que o Wi-Fi.
 - **Guarde uma cópia do firmware original.** Baixe o firmware original do seu modelo no site do fabricante, caso um dia queira voltar.
 
@@ -84,7 +84,7 @@ Para confirmar que conectou, abra num aparelho ligado ao roteador um site que vo
 
 ## Trocar um roteador antigo por um novo
 
-Cada conta vincula de 1 a 6 roteadores, conforme o plano (Básico 1, e mais 1 a cada plano acima). Se o limite não foi atingido, o roteador novo **conecta automaticamente** e fica vinculado, sem desvincular nada. Se o limite foi atingido e você vai trocar por um roteador novo:
+Cada conta vincula de 1 a 4 roteadores, conforme o plano (Individual 1, e mais 1 a cada plano acima). Se o limite não foi atingido, o roteador novo **conecta automaticamente** e fica vinculado, sem desvincular nada. Se o limite foi atingido e você vai trocar por um roteador novo:
 
 1. Entre na conta e abra a seção **Roteador**. Sob o título "Compilar Firmware" fica a lista de roteadores vinculados (com o contador "x / y roteadores"), uma linha por roteador com o modelo e o final do MAC.
 2. Na linha do roteador que você não usa mais, clique em **Desvincular** no fim da linha. Dá para fazer isso mesmo se o roteador antigo estiver quebrado ou longe.
@@ -124,11 +124,11 @@ A maioria dos roteadores tem um modo de recuperação: tire da tomada, segure o 
 
 **Posso voltar ao firmware original?** Pode. Use o modo de recuperação descrito em "Se a instalação der errado" para enviar o firmware original.
 
-**Uma conta pode usar dois roteadores?** No Padrão e acima, pode (o Básico vincula só 1): na seção Roteador, gere o firmware para o modelo do segundo roteador e instale; ele é vinculado automaticamente na primeira conexão.
+**Uma conta pode usar dois roteadores?** No Família e acima, pode (o Individual vincula só 1): na seção Roteador, gere o firmware para o modelo do segundo roteador e instale; ele é vinculado automaticamente na primeira conexão.
 
 **Preciso compilar de novo se trocar de conta?** Não. Saia da conta na página de administração e entre com a conta nova.
 
 **Atualizações futuras exigem reinstalar?** As atualizações de rotina o roteador pega sozinho; você não precisa fazer nada. Só uma versão maior exige compilar de novo e instalar uma vez o arquivo sysupgrade, e o site avisa quando isso acontecer.
 
 ---
-Organizado pela equipe [LeoTun](https://www.leotun.com/pt?utm_source=github&utm_content=router-02) · Dúvidas? Veja a [página de contato](https://www.leotun.com/pt/contact?utm_source=github&utm_content=router-02) (grupos, e-mail e suporte estão todos lá) · Cadastre-se e ganhe 30 minutos de teste grátis; convide um amigo que pague e cada um ganha 15 créditos (cerca de 15 dias do plano Básico), válido por tempo indeterminado
+Organizado pela equipe [LeoTun](https://www.leotun.com/pt?utm_source=github&utm_content=router-02) · Dúvidas? Veja a [página de contato](https://www.leotun.com/pt/contact?utm_source=github&utm_content=router-02) (grupos, e-mail e suporte estão todos lá) · Cadastre-se e ganhe 30 minutos de teste grátis; convide um amigo que pague e cada um ganha 15 créditos (cerca de 15 dias do plano Individual), válido por tempo indeterminado

@@ -6,7 +6,7 @@ O acesso pelo roteador fica vinculado à conta pelo endereço de hardware (MAC):
 
 ## Regras
 
-- Roteadores por conta, conforme o plano: Básico 1, Padrão 2, Pro 3, Elite 4, Empresa 5, Supremo 6. Enquanto o limite não for atingido, um roteador novo é vinculado automaticamente na primeira conexão.
+- Roteadores por conta, conforme o plano: Individual 1, Família 2, Empresa 3, Supremo 4. Enquanto o limite não for atingido, um roteador novo é vinculado automaticamente na primeira conexão.
 - No sentido contrário não há restrição: o mesmo roteador pode ser usado por várias contas, uma depois da outra (parentes que entram cada um com a própria conta).
 - Celulares, computadores e outros clientes não entram nessa regra; eles são contados pelo número de aparelhos on-line ao mesmo tempo.
 
@@ -22,4 +22,4 @@ Se o roteador antigo quebrou ou não está à mão, é só desvincular; ele não
 Um "conflito de vínculo" quase sempre é o limite de roteadores atingido: desvincule um que você não usa na seção Roteador, ou suba de plano.
 
 ---
-Organizado pela equipe [LeoTun](https://www.leotun.com/pt?utm_source=github&utm_content=router-05) · Dúvidas? Veja a [página de contato](https://www.leotun.com/pt/contact?utm_source=github&utm_content=router-05) (grupos, e-mail e suporte estão todos lá) · Cadastre-se e ganhe 30 minutos de teste grátis; convide um amigo que pague e cada um ganha 15 créditos (cerca de 15 dias do plano Básico), oferta permanente
+Organizado pela equipe [LeoTun](https://www.leotun.com/pt?utm_source=github&utm_content=router-05) · Dúvidas? Veja a [página de contato](https://www.leotun.com/pt/contact?utm_source=github&utm_content=router-05) (grupos, e-mail e suporte estão todos lá) · Cadastre-se e ganhe 30 minutos de teste grátis; convide um amigo que pague e cada um ganha 15 créditos (cerca de 15 dias do plano Individual), oferta permanente

@@ -2,7 +2,7 @@
 
 > Versão no site (mais completa): https://www.leotun.com/pt/guides/router?utm_source=github&utm_content=router-07
 
-O roteador resolve o problema de "aparelhos demais, e alguns nem conseguem instalar um aplicativo": a VPN é configurada uma vez no roteador, e a TV, o videogame, a caixa de som inteligente e o celular do parente idoso passam todos por ela automaticamente, sem instalar nada. Basta um roteador que aceite outro firmware e dez minutos de instalação. **Os seis planos pagos podem usar roteador, e cada um vincula de 1 a 6.**
+O roteador resolve o problema de "aparelhos demais, e alguns nem conseguem instalar um aplicativo": a VPN é configurada uma vez no roteador, e a TV, o videogame, a caixa de som inteligente e o celular do parente idoso passam todos por ela automaticamente, sem instalar nada. Basta um roteador que aceite outro firmware e dez minutos de instalação. **Os quatro planos pagos podem usar roteador, e cada um vincula de 1 a 4.**
 
 ## Quando usar e quando não usar
 
@@ -61,11 +61,11 @@ Quando não escolher: para um portátil com duas portas de cabo, o GL-AXT1800; p
 
 ## Perguntas frequentes
 
-**O roteador conta como um aparelho?** Cada um ocupa uma vaga da conta (pelo plano: Básico 2, Padrão 4, Pro 8, Elite 16, Empresa 32, Supremo 64 aparelhos on-line ao mesmo tempo), e os aparelhos ligados a ele não contam separadamente.
+**O roteador conta como um aparelho?** Cada um ocupa uma vaga da conta (pelo plano: Individual 2, Família 4, Empresa 8, Supremo 16 aparelhos on-line ao mesmo tempo), e os aparelhos ligados a ele não contam separadamente.
 
 **Dá para usar para assistir vídeos da China estando no exterior?** Dá, escolha a região China para a linha. O roteador coloca a rede local inteira na VPN, e o IPv6 e o DNS dos aparelhos não conseguem escapar, então os avisos de "restrição de direitos autorais" aparecem menos do que quando um celular conecta sozinho. Veja o [06](06-unlock-chinese-video-with-router.md).
 
 **O firmware tem porta dos fundos?** Ele é compilado a partir do OpenWrt, só com o acréscimo do componente que conecta à VPN e das regras de roteamento dividido; a VPN registra só a duração da conexão e o tráfego total, para cobrança, e não registra o que você acessa.
 
 ---
-Organizado pela equipe [LeoTun](https://www.leotun.com/pt?utm_source=github&utm_content=router-07) · Dúvidas? Veja a [página de contato](https://www.leotun.com/pt/contact?utm_source=github&utm_content=router-07) (grupos, e-mail e suporte estão todos lá) · Cadastre-se e ganhe 30 minutos de teste grátis; convide um amigo que pague e cada um ganha 15 créditos (cerca de 15 dias do plano Básico), oferta permanente
+Organizado pela equipe [LeoTun](https://www.leotun.com/pt?utm_source=github&utm_content=router-07) · Dúvidas? Veja a [página de contato](https://www.leotun.com/pt/contact?utm_source=github&utm_content=router-07) (grupos, e-mail e suporte estão todos lá) · Cadastre-se e ganhe 30 minutos de teste grátis; convide um amigo que pague e cada um ganha 15 créditos (cerca de 15 dias do plano Individual), oferta permanente

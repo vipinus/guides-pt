@@ -39,11 +39,11 @@ Só uma atualização de versão maior do firmware inteiro exige instalar o arqu
 
 ## Perguntas frequentes
 
-**O plano Básico pode usar roteador?** Pode. Os seis planos pagos aceitam roteador, sem limite de velocidade e sem precisar trocar de plano; o Básico vincula 1 roteador, e para vincular mais é só subir de plano.
+**O plano Individual pode usar roteador?** Pode. Os quatro planos pagos aceitam roteador, sem limite de velocidade e sem precisar trocar de plano; o Individual vincula 1 roteador, e para vincular mais é só subir de plano.
 
 **Quantas vagas de aparelho o roteador ocupa?** Uma; os aparelhos ligados a ele não entram na conta.
 
 **O firmware tem porta dos fundos?** Ele é compilado a partir do OpenWrt, só com o acréscimo do componente que conecta à VPN e das regras de roteamento dividido; a VPN registra só a duração da conexão e o tráfego total, para cobrança.
 
 ---
-Organizado pela equipe [LeoTun](https://www.leotun.com/pt?utm_source=github&utm_content=router-08) · Dúvidas? Veja a [página de contato](https://www.leotun.com/pt/contact?utm_source=github&utm_content=router-08) (grupos, e-mail e suporte estão todos lá) · Cadastre-se e ganhe 30 minutos de teste grátis; convide um amigo que pague e cada um ganha 15 créditos (cerca de 15 dias do plano Básico), válido por tempo indeterminado
+Organizado pela equipe [LeoTun](https://www.leotun.com/pt?utm_source=github&utm_content=router-08) · Dúvidas? Veja a [página de contato](https://www.leotun.com/pt/contact?utm_source=github&utm_content=router-08) (grupos, e-mail e suporte estão todos lá) · Cadastre-se e ganhe 30 minutos de teste grátis; convide um amigo que pague e cada um ganha 15 créditos (cerca de 15 dias do plano Individual), válido por tempo indeterminado
